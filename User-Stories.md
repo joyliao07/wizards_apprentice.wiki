@@ -35,4 +35,4 @@
 
 - As a user, I want to see all the pictures submitted to the current prompt, so I can know how many other players are playing the game
 - As a user, I want confirmation that other people are playing so that it can feel more social
-- 
+- As a developer, I want the page to automatically update every time a new picture is submitted, so that manual updating is not required
