@@ -4,7 +4,7 @@ Each story is associated with a fibonacci score, e. g. 1, 2, 3, 5, 8, 13, 20, 40
 
 # Homepage
 
-- _(8)_ As a user, when I visit the homepage, I want to get a brief introduction of the game so I can figure out how to play
+- #(8)# As a user, when I visit the homepage, I want to get a brief introduction of the game so I can figure out how to play
 - As a user, when I visit the homepage, I want to be able to easily find the register page so that I can sign up if I want to play
 - As a developer, I want there to be easy instructions for the game to reduce user confusion.
 - As a developer/designer, I want the design style to interest the user so that they want to play the game.
